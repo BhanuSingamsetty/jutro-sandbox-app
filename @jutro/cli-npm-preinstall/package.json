@@ -1,0 +1,23 @@
+{
+  "name": "@jutro/cli-npm-preinstall",
+  "description": "The npm preinstall lifecycle script for the Jutro Platform CLI",
+  "version": "10.10.3",
+  "author": "Guidewire",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@babel/runtime-corejs3": "7.21.5",
+    "@jutro/cli-common": "10.10.3",
+    "core-js": "3.39.0",
+    "semver": "7.6.3"
+  },
+  "engines": {
+    "node": ">=8.0.0"
+  },
+  "files": [
+    "*"
+  ],
+  "license": "Guidewire Proprietary",
+  "bin": "index.js"
+}

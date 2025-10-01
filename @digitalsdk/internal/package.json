@@ -1,0 +1,20 @@
+{
+  "name": "@digitalsdk/internal",
+  "version": "10.10.3",
+  "description": "",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "main": "src/index",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/digitalsdk-npm-dev-local"
+  },
+  "dependencies": {
+    "@babel/runtime-corejs3": "7.21.5",
+    "ajv-formats": "3.0.1",
+    "axios": "0.30.0",
+    "core-js": "3.39.0",
+    "json-logic-js": "2.0.5",
+    "lodash": "4.17.21",
+    "uuid": "9.0.1"
+  }
+}
